@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#ffffff">
+<meta name="description" content="Sporcalell is a beauty and personal care concept featuring skincare, makeup, fragrance, hair care, body care and beauty accessories.">
+<title>Sporcalell — Beauty & Personal Care</title>
+<link rel="icon" href="assets/favicon.png" type="image/png"><link rel="stylesheet" href="assets/style.css"><script defer src="assets/app.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap header-inner">
+<nav id="nav" aria-label="Main navigation"><a href="#collection">Collection</a><a href="#ritual">Beauty guide</a><a href="#about">About</a></nav>
+<a href="./" class="brand" aria-label="Sporcalell home">sporcalell<span>.</span></a>
+<div class="header-actions"><button class="menu" id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button><button id="saved-toggle" class="saved-toggle" type="button" aria-label="Show saved beauty categories"><span aria-hidden="true">♡</span><span class="saved-label">Saved</span><span id="saved-count">0</span></button></div>
+</div></header>
+<main id="main">
+<section class="wrap hero">
+<div class="hero-image"><img src="assets/hero.webp" alt="Minimal ivory skincare, perfume and personal care packaging arranged on sculptural stone plinths" width="1680" height="1120" fetchpriority="high"></div>
+<div class="hero-copy"><p class="eyebrow">BEAUTY &amp; PERSONAL CARE</p><h1>Beauty,<br><em>in its essence.</em></h1><p>Explore a world of understated elegance, thoughtful care and the little rituals that make every day your own.</p><a class="button" href="#collection">Discover your essentials <span aria-hidden="true">↗</span></a></div>
+</section>
+<section id="collection" class="wrap collection">
+<div class="section-intro"><p class="eyebrow">EXPLORE THE COLLECTION</p><h2>Made for your moments.</h2><p>Find inspiration for your daily beauty routine, from skincare to the finishing touches.</p></div>
+<div class="catalog-bar">
+<div class="filters" role="group" aria-label="Filter beauty categories">
+<button type="button" class="filter active" data-filter="all" aria-pressed="true">All essentials</button>
+<button type="button" class="filter" data-filter="skin" aria-pressed="false">Skincare</button>
+<button type="button" class="filter" data-filter="makeup" aria-pressed="false">Makeup</button>
+<button type="button" class="filter" data-filter="fragrance" aria-pressed="false">Fragrance</button>
+<button type="button" class="filter" data-filter="hair" aria-pressed="false">Hair</button>
+<button type="button" class="filter" data-filter="body" aria-pressed="false">Body</button>
+<button type="button" class="filter" data-filter="accessories" aria-pressed="false">Accessories</button>
+<button type="button" class="filter" data-filter="saved" aria-pressed="false">Saved</button>
+</div>
+<label class="search"><span aria-hidden="true">⌕</span><input id="search" type="search" aria-label="Search beauty categories" placeholder="Search beauty"></label></div>
+<p class="results" id="results" aria-live="polite">6 categories</p>
+<div class="catalog">
+<article class="product" data-key="skin" data-search="skincare skin facial cleanser cream moisturizer serum">
+<div class="product-image"><img src="assets/skin.webp" alt="Frosted serum bottle, moisturizer jar and ivory cleanser tube" width="960" height="640" loading="lazy"><button type="button" class="favorite" data-favorite="skin" aria-label="Save skincare" aria-pressed="false">♡</button></div><div class="product-info"><div><h3>Skincare</h3><p>Care for the everyday.</p></div><button type="button" class="detail" data-detail="skin" aria-label="Explore skincare">↗</button></div>
+</article>
+<article class="product" data-key="makeup" data-search="makeup cosmetics lipstick powder blush palette eyes lips color">
+<div class="product-image"><img src="assets/makeup.webp" alt="Champagne-toned lipstick, powder compact and makeup palette" width="960" height="640" loading="lazy"><button type="button" class="favorite" data-favorite="makeup" aria-label="Save makeup" aria-pressed="false">♡</button></div><div class="product-info"><div><h3>Makeup &amp; cosmetics</h3><p>Express your own style.</p></div><button type="button" class="detail" data-detail="makeup" aria-label="Explore makeup and cosmetics">↗</button></div>
+</article>
+<article class="product" data-key="fragrance" data-search="fragrance perfume scent floral woody fresh luxury">
+<div class="product-image"><img src="assets/fragrance.webp" alt="Clear perfume bottles with champagne gold caps" width="960" height="640" loading="lazy"><button type="button" class="favorite" data-favorite="fragrance" aria-label="Save fragrance" aria-pressed="false">♡</button></div><div class="product-info"><div><h3>Fragrances</h3><p>Find a scent that feels like you.</p></div><button type="button" class="detail" data-detail="fragrance" aria-label="Explore fragrances">↗</button></div>
+</article>
+<article class="product" data-key="hair" data-search="hair care shampoo conditioner styling haircare">
+<div class="product-image"><img src="assets/hair.webp" alt="White hair care bottles beside a neutral towel" width="960" height="640" loading="lazy"><button type="button" class="favorite" data-favorite="hair" aria-label="Save hair care" aria-pressed="false">♡</button></div><div class="product-info"><div><h3>Hair care</h3><p>Make room for daily care.</p></div><button type="button" class="detail" data-detail="hair" aria-label="Explore hair care">↗</button></div>
+</article>
+<article class="product" data-key="body" data-search="body care lotion creams soap bath body wash personal care">
+<div class="product-image"><img src="assets/body.webp" alt="Ivory body care lotion and cream with white cotton towel" width="960" height="640" loading="lazy"><button type="button" class="favorite" data-favorite="body" aria-label="Save body care" aria-pressed="false">♡</button></div><div class="product-info"><div><h3>Body care</h3><p>A moment of everyday comfort.</p></div><button type="button" class="detail" data-detail="body" aria-label="Explore body care">↗</button></div>
+</article>
+<article class="product" data-key="accessories" data-search="beauty accessories brushes tools sponge cosmetic bag pouch applicators">
+<div class="product-image"><img src="assets/accessories.webp" alt="Beauty brushes, makeup sponge and ivory cosmetic pouch" width="960" height="640" loading="lazy"><button type="button" class="favorite" data-favorite="accessories" aria-label="Save beauty accessories" aria-pressed="false">♡</button></div><div class="product-info"><div><h3>Beauty accessories</h3><p>Thoughtful finishing touches.</p></div><button type="button" class="detail" data-detail="accessories" aria-label="Explore beauty accessories">↗</button></div>
+</article>
+</div>
+<div class="empty" id="empty" hidden><h3>No matching categories</h3><p id="empty-message">Try a different search or explore all essentials.</p><button id="reset" type="button" class="button">Show the collection</button></div>
+<p class="note">Collection imagery illustrates beauty concepts. Product availability and ordering are not yet confirmed.</p>
+</section>
+<section id="ritual" class="guide"><div class="wrap guide-grid"><div class="guide-copy"><p class="eyebrow">THE BEAUTY GUIDE</p><h2>Keep your ritual<br><em>beautifully simple.</em></h2><p>Choose essentials that fit your preferences and make time for a routine you enjoy.</p></div><div class="accordion">
+<details open><summary>Skincare essentials</summary><p>Consider a gentle cleanser and a moisturizer suited to your preferences. Read product labels, follow directions and introduce new products thoughtfully.</p></details>
+<details><summary>Makeup and accessories</summary><p>Explore shades and finishes that fit your personal style. Choose the tools you enjoy using and care for them according to their instructions.</p></details>
+<details><summary>Hair, body and fragrance</summary><p>Consider texture, scent and the kinds of products you prefer in your everyday routine. Choose fragrances based on the notes you enjoy.</p></details>
+</div></div></section>
+<section class="wrap about" id="about"><p class="eyebrow">ABOUT SPORCALELL</p><h2>Beauty is <em>personal.</em></h2><p>Sporcalell is a developing beauty and personal care brand concept centered on elegance, simplicity and self-expression. Our digital collection brings together ideas for skincare, cosmetics, fragrance, hair and body care, and beauty accessories.</p><a class="text-link" href="#collection">Explore the collection <span aria-hidden="true">↗</span></a></section>
+</main>
+<footer><div class="wrap footer-top"><a href="./" class="brand">sporcalell<span>.</span></a><nav aria-label="Footer navigation"><a href="#collection">Collection</a><a href="#ritual">Beauty guide</a><a href="#about">About</a></nav></div><div class="wrap footer-bottom"><span>© <span id="year">2026</span> Sporcalell.</span><span>Concept showcase · Online ordering is not available.</span></div></footer>
+<dialog id="dialog" aria-labelledby="dialog-title"><button type="button" class="close" aria-label="Close category details">×</button><img id="dialog-image" src="assets/skin.webp" width="960" height="640" alt=""><div class="dialog-copy"><h2 id="dialog-title"></h2><p id="dialog-description"></p><ul id="dialog-list"></ul><p class="note">Illustrative category information; no confirmed stock.</p><button type="button" id="dialog-save" class="button">Save category</button></div></dialog>
+</body></html>
