@@ -1,16 +1,40 @@
-## Hi there 👋
+# Sporcalell — Beauty & Personal Care
 
-<!--
-**sporcalell/sporcalell** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Us
 
-Here are some ideas to get you started:
+Sporcalell is a beauty and personal care brand focused on cosmetics, skincare, fragrances, and everyday self-care essentials.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Our vision is to celebrate individual beauty through elegance, simplicity, and personal expression.
+
+## Product Categories
+
+- Skincare
+- Makeup and Cosmetics
+- Fragrances and Perfumes
+- Hair Care
+- Body Care
+- Beauty Accessories
+
+## Our Mission
+
+To bring together beauty and personal care concepts that complement individual lifestyles and everyday routines.
+
+## Our Values
+
+- Quality and attention to detail
+- Elegance and innovation
+- Personal expression
+- Transparency
+- Customer satisfaction
+
+## Website
+
+https://sporcalell.github.io
+
+## About This Repository
+
+This repository contains the website project for Sporcalell, developed to showcase its brand identity and beauty collection.
+
+---
+
+© 2026 Sporcalell. All rights reserved.
